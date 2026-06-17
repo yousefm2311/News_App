@@ -1,16 +1,54 @@
-# news_app_api_new
+# News App
 
-A new Flutter project.
+A Flutter news application focused on consuming API-driven content and presenting articles in a clean mobile interface.
+
+## Status
+
+Public portfolio candidate.
+
+## Features
+
+- News feed UI
+- API-driven article content foundation
+- Mobile-first reading experience
+- Ready for categories, search, and article details documentation
+
+## Tech Stack
+
+- Flutter
+- Dart
+- REST API integration
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/News_App.git
+cd News_App
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Environment Variables
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Create local configuration when connecting to a news API.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```env
+NEWS_API_KEY=
+API_BASE_URL=
+```
+
+Never commit real API keys or production credentials.
+
+## Screenshots
+
+Add feed and article screenshots before pinning this repository.
+
+```md
+![News feed](docs/screenshots/news-feed.png)
+```
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
